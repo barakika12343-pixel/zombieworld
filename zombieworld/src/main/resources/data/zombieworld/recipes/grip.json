@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shaped", "pattern": ["II", " W"], "key": {"I": {"item": "minecraft:iron_ingot"}, "W": {"item": "minecraft:black_wool"}}, "result": {"item": "zombieworld:grip", "count": 1}}
